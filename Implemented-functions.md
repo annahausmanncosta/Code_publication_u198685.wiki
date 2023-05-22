@@ -25,8 +25,7 @@ On:
 
 We can do a loop to go through all the gens. 
 
-  for i in range(n):
-        
+  for i in range(n):   
      r_prime = np.random.normal(0,1)  
      r_hat = np.random.normal(0,1) 
      r = np.random.normal(0,1)  
