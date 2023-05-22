@@ -12,7 +12,7 @@ Also, the class has two methods:
 - Set random genotype (in the case we not define any genotype)
 - Set sigma: to assign a initial sigma for all the individus before the simulation.
 
-** The structure of the main function: **
+**The structure of the main function:**
  
 Started with the calculation of all the individual fitness, we need to call the fitness function created before: 
 
