@@ -18,8 +18,8 @@ After that, we create an empty list called population and appended all the indiv
 Finally, we call the function and print the best individu after 100 generations: 
 - we chose 80 new childs to generated and a 120 for the selection function of the population 
 
-bestindividual = algorisme(poblacio, 80, 120, x, y) 
+    bestindividual = algorisme(poblacio, 80, 120, x, y) 
 
-print(bestindividual.genotype)
+    print(bestindividual.genotype)
 
 To conclude, at the end of all the code will appear a genotype composed for two genes that in theory represent the best individual selected based on his fitness. 
