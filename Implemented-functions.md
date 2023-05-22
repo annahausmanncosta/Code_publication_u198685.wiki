@@ -51,10 +51,11 @@ In the order function, you enter the population and regarding the fitness of eac
 
 Order function only need this line: 
 
-list(sorted(poblacio, key=lambda atr: atr.fitness))
+    list(sorted(poblacio, key=lambda atr: atr.fitness))
 
 Select function use a condition to return the desired population: 
- if mu>= len(poblacio):
+   
+    if mu>= len(poblacio):
         
         return (poblacio)
         
