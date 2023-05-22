@@ -12,6 +12,10 @@ We use the mean square error, and the dataset of the equation (a, b) are the cor
     MSE = np.mean(np.square(y - ysoroll))
     fitness = 1.0 / MSE
 
+
+***Input of the function***: an individual, x, y
+***Output of the function***: the fitness that correspond to the individual input
+
 **2. The mutation function:** This function represents the gaussian mutation. Each parameter has its own standard deviation that self-adapts during evolution. For each individual, the mutation of each parameter $i, i = 1,...n$, consists of two steps: mutation of $\sigma_i$ and mutation of parameter $x_i$ according to the new $\sigma_i$.
 
 - $\sigma_i(t+1)=\sigma_i(t) exp(\tau' r' + \tau \hat{r_i})$
@@ -25,15 +29,19 @@ On:
 
 We can do a loop to go through all the gens. 
 
-  for i in range(n):   
-     r_prime = np.random.normal(0,1)  
-     r_hat = np.random.normal(0,1) 
-     r = np.random.normal(0,1)  
+for i in range(n):
         
-     fill.sigma[i] = fill.sigma[i]*math.exp(tau_prime*r_prime + tau*r_hat)
+        r_prime = np.random.normal(0,1)     
+        r_hat = np.random.normal(0,1)  
+        r = np.random.normal(0,1) 
+
+        fill.sigma[i] = fill.sigma[i]*math.exp(tau_prime*r_prime + tau*r_hat)
     
-     fill.genotype[i] = fill.genotype[i] + fill.sigma[i]*r  
+        fill.genotype[i] = fill.genotype[i] + fill.sigma[i]*r  
 
 
-    
-  
+***Input of the function***: an individual
+***Output of the function***: a mutate individual of the next generation
+
+
+
