@@ -1,7 +1,7 @@
-Welcome to the Code_publication_u198685 wiki!
+Exploring the Code: Understanding an Evolutionary Algorithm with Self-Adaptation
 
-About the code: 
+This wiki aims to provide insights into the inner workings of a code designed to implement an evolutionary algorithm with self-adaptation. The code is structured into several components, all working together to create a dynamic process. It starts by generating an initial population, which serves as the foundation for producing the next generation through mutation operations. As the algorithm progresses, selected individuals are carried forward from one generation to the next until, after a specified number of generations (denoted as "x"), the individual with the highest fitness is identified.
 
-The code consists of several parts in order to achieve an evolutionary algorithm with self-adaptation, generating an initial population that will generate the next generation with mutation. The selected individuals will pass from generation to generation until, after x generations, we can find the individual with the best fitness
+The fitness of each individual is crucial in determining their performance within the algorithm. In this particular code, fitness is calculated based on the individual's genotype. The genotype consists of two genes, which contribute to the overall evaluation of the individual's suitability and success within the evolving population.
 
-The fitness of each individual is calculated based on its genotype, in this case, the genotype is composed of two genes.
+By delving into this code, we can gain a deeper understanding of how self-adaptation and genotype-based fitness assessment contribute to the optimization process within the evolutionary algorithm.
